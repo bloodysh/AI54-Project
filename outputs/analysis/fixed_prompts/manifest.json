@@ -1,0 +1,402 @@
+[
+  {
+    "prompt": "a photo of pizza",
+    "kind": "familiar",
+    "variant": "base",
+    "seed": 7,
+    "steps": 30,
+    "guidance": 7.5,
+    "sampler": "DPM-Solver++",
+    "file": "outputs/analysis/fixed_prompts/p0_base_seed7.png"
+  },
+  {
+    "prompt": "a photo of pizza",
+    "kind": "familiar",
+    "variant": "base",
+    "seed": 8,
+    "steps": 30,
+    "guidance": 7.5,
+    "sampler": "DPM-Solver++",
+    "file": "outputs/analysis/fixed_prompts/p0_base_seed8.png"
+  },
+  {
+    "prompt": "a photo of steak",
+    "kind": "familiar",
+    "variant": "base",
+    "seed": 7,
+    "steps": 30,
+    "guidance": 7.5,
+    "sampler": "DPM-Solver++",
+    "file": "outputs/analysis/fixed_prompts/p1_base_seed7.png"
+  },
+  {
+    "prompt": "a photo of steak",
+    "kind": "familiar",
+    "variant": "base",
+    "seed": 8,
+    "steps": 30,
+    "guidance": 7.5,
+    "sampler": "DPM-Solver++",
+    "file": "outputs/analysis/fixed_prompts/p1_base_seed8.png"
+  },
+  {
+    "prompt": "a photo of sushi",
+    "kind": "familiar",
+    "variant": "base",
+    "seed": 7,
+    "steps": 30,
+    "guidance": 7.5,
+    "sampler": "DPM-Solver++",
+    "file": "outputs/analysis/fixed_prompts/p2_base_seed7.png"
+  },
+  {
+    "prompt": "a photo of sushi",
+    "kind": "familiar",
+    "variant": "base",
+    "seed": 8,
+    "steps": 30,
+    "guidance": 7.5,
+    "sampler": "DPM-Solver++",
+    "file": "outputs/analysis/fixed_prompts/p2_base_seed8.png"
+  },
+  {
+    "prompt": "a photo of sushi on a wooden table at the beach",
+    "kind": "novel scene",
+    "variant": "base",
+    "seed": 7,
+    "steps": 30,
+    "guidance": 7.5,
+    "sampler": "DPM-Solver++",
+    "file": "outputs/analysis/fixed_prompts/p3_base_seed7.png"
+  },
+  {
+    "prompt": "a photo of sushi on a wooden table at the beach",
+    "kind": "novel scene",
+    "variant": "base",
+    "seed": 8,
+    "steps": 30,
+    "guidance": 7.5,
+    "sampler": "DPM-Solver++",
+    "file": "outputs/analysis/fixed_prompts/p3_base_seed8.png"
+  },
+  {
+    "prompt": "a photo of a burger",
+    "kind": "unseen class",
+    "variant": "base",
+    "seed": 7,
+    "steps": 30,
+    "guidance": 7.5,
+    "sampler": "DPM-Solver++",
+    "file": "outputs/analysis/fixed_prompts/p4_base_seed7.png"
+  },
+  {
+    "prompt": "a photo of a burger",
+    "kind": "unseen class",
+    "variant": "base",
+    "seed": 8,
+    "steps": 30,
+    "guidance": 7.5,
+    "sampler": "DPM-Solver++",
+    "file": "outputs/analysis/fixed_prompts/p4_base_seed8.png"
+  },
+  {
+    "prompt": "a photo of pizza",
+    "kind": "familiar",
+    "variant": "step500",
+    "seed": 7,
+    "steps": 30,
+    "guidance": 7.5,
+    "sampler": "DPM-Solver++",
+    "file": "outputs/analysis/fixed_prompts/p0_step500_seed7.png"
+  },
+  {
+    "prompt": "a photo of pizza",
+    "kind": "familiar",
+    "variant": "step500",
+    "seed": 8,
+    "steps": 30,
+    "guidance": 7.5,
+    "sampler": "DPM-Solver++",
+    "file": "outputs/analysis/fixed_prompts/p0_step500_seed8.png"
+  },
+  {
+    "prompt": "a photo of steak",
+    "kind": "familiar",
+    "variant": "step500",
+    "seed": 7,
+    "steps": 30,
+    "guidance": 7.5,
+    "sampler": "DPM-Solver++",
+    "file": "outputs/analysis/fixed_prompts/p1_step500_seed7.png"
+  },
+  {
+    "prompt": "a photo of steak",
+    "kind": "familiar",
+    "variant": "step500",
+    "seed": 8,
+    "steps": 30,
+    "guidance": 7.5,
+    "sampler": "DPM-Solver++",
+    "file": "outputs/analysis/fixed_prompts/p1_step500_seed8.png"
+  },
+  {
+    "prompt": "a photo of sushi",
+    "kind": "familiar",
+    "variant": "step500",
+    "seed": 7,
+    "steps": 30,
+    "guidance": 7.5,
+    "sampler": "DPM-Solver++",
+    "file": "outputs/analysis/fixed_prompts/p2_step500_seed7.png"
+  },
+  {
+    "prompt": "a photo of sushi",
+    "kind": "familiar",
+    "variant": "step500",
+    "seed": 8,
+    "steps": 30,
+    "guidance": 7.5,
+    "sampler": "DPM-Solver++",
+    "file": "outputs/analysis/fixed_prompts/p2_step500_seed8.png"
+  },
+  {
+    "prompt": "a photo of sushi on a wooden table at the beach",
+    "kind": "novel scene",
+    "variant": "step500",
+    "seed": 7,
+    "steps": 30,
+    "guidance": 7.5,
+    "sampler": "DPM-Solver++",
+    "file": "outputs/analysis/fixed_prompts/p3_step500_seed7.png"
+  },
+  {
+    "prompt": "a photo of sushi on a wooden table at the beach",
+    "kind": "novel scene",
+    "variant": "step500",
+    "seed": 8,
+    "steps": 30,
+    "guidance": 7.5,
+    "sampler": "DPM-Solver++",
+    "file": "outputs/analysis/fixed_prompts/p3_step500_seed8.png"
+  },
+  {
+    "prompt": "a photo of a burger",
+    "kind": "unseen class",
+    "variant": "step500",
+    "seed": 7,
+    "steps": 30,
+    "guidance": 7.5,
+    "sampler": "DPM-Solver++",
+    "file": "outputs/analysis/fixed_prompts/p4_step500_seed7.png"
+  },
+  {
+    "prompt": "a photo of a burger",
+    "kind": "unseen class",
+    "variant": "step500",
+    "seed": 8,
+    "steps": 30,
+    "guidance": 7.5,
+    "sampler": "DPM-Solver++",
+    "file": "outputs/analysis/fixed_prompts/p4_step500_seed8.png"
+  },
+  {
+    "prompt": "a photo of pizza",
+    "kind": "familiar",
+    "variant": "step1000",
+    "seed": 7,
+    "steps": 30,
+    "guidance": 7.5,
+    "sampler": "DPM-Solver++",
+    "file": "outputs/analysis/fixed_prompts/p0_step1000_seed7.png"
+  },
+  {
+    "prompt": "a photo of pizza",
+    "kind": "familiar",
+    "variant": "step1000",
+    "seed": 8,
+    "steps": 30,
+    "guidance": 7.5,
+    "sampler": "DPM-Solver++",
+    "file": "outputs/analysis/fixed_prompts/p0_step1000_seed8.png"
+  },
+  {
+    "prompt": "a photo of steak",
+    "kind": "familiar",
+    "variant": "step1000",
+    "seed": 7,
+    "steps": 30,
+    "guidance": 7.5,
+    "sampler": "DPM-Solver++",
+    "file": "outputs/analysis/fixed_prompts/p1_step1000_seed7.png"
+  },
+  {
+    "prompt": "a photo of steak",
+    "kind": "familiar",
+    "variant": "step1000",
+    "seed": 8,
+    "steps": 30,
+    "guidance": 7.5,
+    "sampler": "DPM-Solver++",
+    "file": "outputs/analysis/fixed_prompts/p1_step1000_seed8.png"
+  },
+  {
+    "prompt": "a photo of sushi",
+    "kind": "familiar",
+    "variant": "step1000",
+    "seed": 7,
+    "steps": 30,
+    "guidance": 7.5,
+    "sampler": "DPM-Solver++",
+    "file": "outputs/analysis/fixed_prompts/p2_step1000_seed7.png"
+  },
+  {
+    "prompt": "a photo of sushi",
+    "kind": "familiar",
+    "variant": "step1000",
+    "seed": 8,
+    "steps": 30,
+    "guidance": 7.5,
+    "sampler": "DPM-Solver++",
+    "file": "outputs/analysis/fixed_prompts/p2_step1000_seed8.png"
+  },
+  {
+    "prompt": "a photo of sushi on a wooden table at the beach",
+    "kind": "novel scene",
+    "variant": "step1000",
+    "seed": 7,
+    "steps": 30,
+    "guidance": 7.5,
+    "sampler": "DPM-Solver++",
+    "file": "outputs/analysis/fixed_prompts/p3_step1000_seed7.png"
+  },
+  {
+    "prompt": "a photo of sushi on a wooden table at the beach",
+    "kind": "novel scene",
+    "variant": "step1000",
+    "seed": 8,
+    "steps": 30,
+    "guidance": 7.5,
+    "sampler": "DPM-Solver++",
+    "file": "outputs/analysis/fixed_prompts/p3_step1000_seed8.png"
+  },
+  {
+    "prompt": "a photo of a burger",
+    "kind": "unseen class",
+    "variant": "step1000",
+    "seed": 7,
+    "steps": 30,
+    "guidance": 7.5,
+    "sampler": "DPM-Solver++",
+    "file": "outputs/analysis/fixed_prompts/p4_step1000_seed7.png"
+  },
+  {
+    "prompt": "a photo of a burger",
+    "kind": "unseen class",
+    "variant": "step1000",
+    "seed": 8,
+    "steps": 30,
+    "guidance": 7.5,
+    "sampler": "DPM-Solver++",
+    "file": "outputs/analysis/fixed_prompts/p4_step1000_seed8.png"
+  },
+  {
+    "prompt": "a photo of pizza",
+    "kind": "familiar",
+    "variant": "step1500",
+    "seed": 7,
+    "steps": 30,
+    "guidance": 7.5,
+    "sampler": "DPM-Solver++",
+    "file": "outputs/analysis/fixed_prompts/p0_step1500_seed7.png"
+  },
+  {
+    "prompt": "a photo of pizza",
+    "kind": "familiar",
+    "variant": "step1500",
+    "seed": 8,
+    "steps": 30,
+    "guidance": 7.5,
+    "sampler": "DPM-Solver++",
+    "file": "outputs/analysis/fixed_prompts/p0_step1500_seed8.png"
+  },
+  {
+    "prompt": "a photo of steak",
+    "kind": "familiar",
+    "variant": "step1500",
+    "seed": 7,
+    "steps": 30,
+    "guidance": 7.5,
+    "sampler": "DPM-Solver++",
+    "file": "outputs/analysis/fixed_prompts/p1_step1500_seed7.png"
+  },
+  {
+    "prompt": "a photo of steak",
+    "kind": "familiar",
+    "variant": "step1500",
+    "seed": 8,
+    "steps": 30,
+    "guidance": 7.5,
+    "sampler": "DPM-Solver++",
+    "file": "outputs/analysis/fixed_prompts/p1_step1500_seed8.png"
+  },
+  {
+    "prompt": "a photo of sushi",
+    "kind": "familiar",
+    "variant": "step1500",
+    "seed": 7,
+    "steps": 30,
+    "guidance": 7.5,
+    "sampler": "DPM-Solver++",
+    "file": "outputs/analysis/fixed_prompts/p2_step1500_seed7.png"
+  },
+  {
+    "prompt": "a photo of sushi",
+    "kind": "familiar",
+    "variant": "step1500",
+    "seed": 8,
+    "steps": 30,
+    "guidance": 7.5,
+    "sampler": "DPM-Solver++",
+    "file": "outputs/analysis/fixed_prompts/p2_step1500_seed8.png"
+  },
+  {
+    "prompt": "a photo of sushi on a wooden table at the beach",
+    "kind": "novel scene",
+    "variant": "step1500",
+    "seed": 7,
+    "steps": 30,
+    "guidance": 7.5,
+    "sampler": "DPM-Solver++",
+    "file": "outputs/analysis/fixed_prompts/p3_step1500_seed7.png"
+  },
+  {
+    "prompt": "a photo of sushi on a wooden table at the beach",
+    "kind": "novel scene",
+    "variant": "step1500",
+    "seed": 8,
+    "steps": 30,
+    "guidance": 7.5,
+    "sampler": "DPM-Solver++",
+    "file": "outputs/analysis/fixed_prompts/p3_step1500_seed8.png"
+  },
+  {
+    "prompt": "a photo of a burger",
+    "kind": "unseen class",
+    "variant": "step1500",
+    "seed": 7,
+    "steps": 30,
+    "guidance": 7.5,
+    "sampler": "DPM-Solver++",
+    "file": "outputs/analysis/fixed_prompts/p4_step1500_seed7.png"
+  },
+  {
+    "prompt": "a photo of a burger",
+    "kind": "unseen class",
+    "variant": "step1500",
+    "seed": 8,
+    "steps": 30,
+    "guidance": 7.5,
+    "sampler": "DPM-Solver++",
+    "file": "outputs/analysis/fixed_prompts/p4_step1500_seed8.png"
+  }
+]

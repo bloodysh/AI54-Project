@@ -1,0 +1,107 @@
+rombach:
+  type: article
+  title: High-Resolution Image Synthesis with Latent Diffusion Models
+  author: ["Rombach, Robin", "Blattmann, Andreas", "Lorenz, Dominik", "Esser, Patrick", "Ommer, Björn"]
+  date: 2022
+  parent:
+    type: proceedings
+    title: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+
+lora:
+  type: article
+  title: "LoRA: Low-Rank Adaptation of Large Language Models"
+  author: ["Hu, Edward J.", "Shen, Yelong", "Wallis, Phillip", "Allen-Zhu, Zeyuan", "Li, Yuanzhi", "Wang, Shean", "Wang, Lu", "Chen, Weizhu"]
+  date: 2022
+  parent:
+    type: proceedings
+    title: International Conference on Learning Representations (ICLR)
+
+ddpm:
+  type: article
+  title: Denoising Diffusion Probabilistic Models
+  author: ["Ho, Jonathan", "Jain, Ajay", "Abbeel, Pieter"]
+  date: 2020
+  parent:
+    type: proceedings
+    title: Advances in Neural Information Processing Systems (NeurIPS)
+
+food101:
+  type: article
+  title: "Food-101 – Mining Discriminative Components with Random Forests"
+  author: ["Bossard, Lukas", "Guillaumin, Matthieu", "Van Gool, Luc"]
+  date: 2014
+  parent:
+    type: proceedings
+    title: European Conference on Computer Vision (ECCV)
+
+vae:
+  type: article
+  title: Auto-Encoding Variational Bayes
+  author: ["Kingma, Diederik P.", "Welling, Max"]
+  date: 2014
+  parent:
+    type: proceedings
+    title: International Conference on Learning Representations (ICLR)
+
+clip:
+  type: article
+  title: Learning Transferable Visual Models From Natural Language Supervision
+  author: ["Radford, Alec", "Kim, Jong Wook", "Hallacy, Chris", "Ramesh, Aditya", "Goh, Gabriel", "Agarwal, Sandhini", "Sastry, Girish", "Askell, Amanda", "Mishkin, Pamela", "Clark, Jack", "Krueger, Gretchen", "Sutskever, Ilya"]
+  date: 2021
+  parent:
+    type: proceedings
+    title: International Conference on Machine Learning (ICML)
+
+unet:
+  type: article
+  title: "U-Net: Convolutional Networks for Biomedical Image Segmentation"
+  author: ["Ronneberger, Olaf", "Fischer, Philipp", "Brox, Thomas"]
+  date: 2015
+  parent:
+    type: proceedings
+    title: Medical Image Computing and Computer-Assisted Intervention (MICCAI)
+
+dpmsolver:
+  type: article
+  title: "DPM-Solver++: Fast Solver for Guided Sampling of Diffusion Probabilistic Models"
+  author: ["Lu, Cheng", "Zhou, Yuhao", "Bao, Fan", "Chen, Jianfei", "Li, Chongxuan", "Zhu, Jun"]
+  date: 2022
+  parent:
+    type: repository
+    title: arXiv preprint arXiv:2211.01095
+
+cfg:
+  type: article
+  title: Classifier-Free Diffusion Guidance
+  author: ["Ho, Jonathan", "Salimans, Tim"]
+  date: 2021
+  parent:
+    type: proceedings
+    title: NeurIPS Workshop on Deep Generative Models and Downstream Applications
+
+fid:
+  type: article
+  title: GANs Trained by a Two Time-Scale Update Rule Converge to a Local Nash Equilibrium
+  author: ["Heusel, Martin", "Ramsauer, Hubert", "Unterthiner, Thomas", "Nessler, Bernhard", "Hochreiter, Sepp"]
+  date: 2017
+  parent:
+    type: proceedings
+    title: Advances in Neural Information Processing Systems (NeurIPS)
+
+kid:
+  type: article
+  title: Demystifying MMD GANs
+  author: ["Bińkowski, Mikołaj", "Sutherland, Danica J.", "Arbel, Michael", "Gretton, Arthur"]
+  date: 2018
+  parent:
+    type: proceedings
+    title: International Conference on Learning Representations (ICLR)
+
+clipscore:
+  type: article
+  title: "CLIPScore: A Reference-free Evaluation Metric for Image Captioning"
+  author: ["Hessel, Jack", "Holtzman, Ari", "Forbes, Maxwell", "Le Bras, Ronan", "Choi, Yejin"]
+  date: 2021
+  parent:
+    type: proceedings
+    title: Conference on Empirical Methods in Natural Language Processing (EMNLP)

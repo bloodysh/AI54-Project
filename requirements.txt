@@ -1,0 +1,12 @@
+torch>=2.2
+torchvision
+diffusers>=0.30
+transformers
+accelerate
+peft>=0.12
+safetensors
+datasets
+pillow
+torchmetrics[image]
+torch-fidelity
+matplotlib

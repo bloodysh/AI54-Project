@@ -1,0 +1,34 @@
+{
+  "n_images": 450,
+  "n_agree": 447,
+  "caption_templates": [
+    "a photo of {}",
+    "a close-up photo of {}",
+    "a photo of a plate of {}",
+    "a delicious serving of {}",
+    "{}, food photography"
+  ],
+  "flagged": [
+    {
+      "index": 83,
+      "label": "pizza",
+      "clip_prediction": "steak",
+      "clip_prob_label": 0.356,
+      "file": "train083_label-pizza_clip-steak.jpg"
+    },
+    {
+      "index": 122,
+      "label": "pizza",
+      "clip_prediction": "sushi",
+      "clip_prob_label": 0.271,
+      "file": "train122_label-pizza_clip-sushi.jpg"
+    },
+    {
+      "index": 368,
+      "label": "sushi",
+      "clip_prediction": "steak",
+      "clip_prob_label": 0.01,
+      "file": "train368_label-sushi_clip-steak.jpg"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "real test": {
+    "n": 150,
+    "nn_similarity_mean": 0.8936126828193665,
+    "nn_similarity_median": 0.8950985670089722,
+    "nn_similarity_max": 0.959460437297821,
+    "share_above_0.95": 0.03333333507180214,
+    "share_above_0.90": 0.4466666579246521
+  },
+  "generated (base)": {
+    "n": 150,
+    "nn_similarity_mean": 0.8873599171638489,
+    "nn_similarity_median": 0.8913441896438599,
+    "nn_similarity_max": 0.9441542625427246,
+    "share_above_0.95": 0.0,
+    "share_above_0.90": 0.3733333349227905
+  },
+  "generated (lora)": {
+    "n": 150,
+    "nn_similarity_mean": 0.9100689888000488,
+    "nn_similarity_median": 0.9128401279449463,
+    "nn_similarity_max": 0.9480311870574951,
+    "share_above_0.95": 0.0,
+    "share_above_0.90": 0.7333333492279053
+  },
+  "top_lora_pairs": [
+    {
+      "rank": 0,
+      "similarity": 0.9480311870574951,
+      "train_index": 99
+    },
+    {
+      "rank": 1,
+      "similarity": 0.9451014399528503,
+      "train_index": 99
+    },
+    {
+      "rank": 2,
+      "similarity": 0.9443162679672241,
+      "train_index": 397
+    },
+    {
+      "rank": 3,
+      "similarity": 0.9433777928352356,
+      "train_index": 99
+    }
+  ]
+}
